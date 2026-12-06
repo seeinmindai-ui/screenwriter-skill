@@ -11,7 +11,7 @@
 Скопируйте запрос в Codex.
 
 ```text
-$skill-installer Установи навык из https://github.com/seeinmindai-ui/screenwriter-skill/tree/main/skills/screenwriter
+$skill-installer Установи навык из https://github.com/seeinmindai-ui/screenwriter-skill/tree/main/skills/screenwriter через Git
 ```
 
 После установки вызовите `$screenwriter` в новом сообщении Codex.
